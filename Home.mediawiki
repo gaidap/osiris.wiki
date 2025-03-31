@@ -1,1 +1,4 @@
 Welcome to the osiris wiki!
+
+***
+__TOC__
